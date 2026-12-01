@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+vendor
+node_modules
+fastapi
+storage/logs/*.log
+storage/app/public/camera_images/*
+storage/app/public/phone_camera_images/*
+bootstrap/cache/*.php
+bootstrap/cache/*.tmp
+tests
+*.sql
+README.md
