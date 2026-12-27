@@ -99,7 +99,7 @@ Fill in `.env` values (`DB_PASSWORD`, `INFOBIP_*`, `OPENWEATHER_API_KEY`, and op
 
 ### 2. Add the Trained AI Model
 
-Download `Final_model.keras` from **GitHub Releases** (see [fastapi/model/README.md](fastapi/model/README.md)) and place it at:
+The trained model is not included in this repository and is not currently published as a GitHub Release. Obtain `Final_model.keras` from the project maintainer (see [fastapi/model/README.md](fastapi/model/README.md)) and place it at:
 
 ```text
 fastapi/model/Final_model.keras

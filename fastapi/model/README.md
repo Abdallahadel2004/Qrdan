@@ -4,7 +4,7 @@ The trained TensorFlow/Keras model file (`Final_model.keras`, ~272 MB) is intent
 
 ## Setup
 
-1. Download `Final_model.keras` from the project's **GitHub Releases** (or Hugging Face Hub).
+1. Obtain `Final_model.keras` from the project maintainer. The model is not included in this repository and is not currently published as a GitHub Release or on Hugging Face Hub.
 2. Place it in this directory:
 
 ```text
